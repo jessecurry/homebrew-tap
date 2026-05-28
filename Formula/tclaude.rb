@@ -1,8 +1,8 @@
 class Tclaude < Formula
   desc "Tmux session manager for Claude Code"
   homepage "https://github.com/BoutLabs/tclaude"
-  url "https://github.com/BoutLabs/tclaude/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "d54a5929d0de54fef1642065ec652311b690be5fa92b72170508da09eb9822fd"
+  url "https://github.com/BoutLabs/tclaude/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "abc167580e982dc53f77a2cd6c5a6eaa660706dffb917d0c464a649cbaba138d"
   license "MIT"
 
   depends_on "tmux"
